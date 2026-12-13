@@ -1,7 +1,7 @@
 {
     "name": "Bengal Airways",
     "color": "",
-    "bgcolor": "",
+    "bgcolor": "#F5EF2C",
     "aircrafts": {
         "concorde": {
             "name": "Aerospatiale France - British Aircraft Corporation Concorde",
